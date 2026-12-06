@@ -7,7 +7,7 @@ const MAX_CHARACTERS = 200;
 
 // Label header: the standard opening of a product warning label.
 const header = 'WARNING:';
-// The machine's tally of promises made, straight from its notes on the owner.
+// The machine's tally of 'lunch sometime' promises, straight from its notes on the owner.
 const lunchesPromised = 312;
 // The tally of lunches actually attended.
 const lunchesAttended = 0;
